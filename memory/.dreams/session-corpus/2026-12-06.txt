@@ -1,1 +1,2 @@
 [main/sessions/main/73688c3e-1ded-4fa7-b09d-a1b1344afcad#L9] Assistant: Pulled `heyron-tutorial` and updated the local mirror at `documents/heyron-tutorials/`.
+[main/sessions/main/070b84c9-488e-49be-b904-8c5106e62a1b#L18] Assistant: The Skill Workshop directory is empty: the full listing showed only `.` and no skill folders or files. I made no changes; there was no collection to audit.
