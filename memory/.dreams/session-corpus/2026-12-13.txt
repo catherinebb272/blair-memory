@@ -1,1 +1,2 @@
 [main/sessions/main/903f69f5-afeb-4e1c-9152-40fef50b1c67#L12] Assistant: Pulled `heyron-tutorial` and copied its files into the local `documents/heyron-tutorials/` mirror. Verified the mirror contains the updated tutorial files.
+[main/sessions/main/5928354d-ed91-4391-a75f-2c9a14b291b4#L9] Assistant: The review could not proceed: `/home/node/.openclaw/agents/main/agent/workshop-skills` contains no files or subdirectories, so there were no skills or supporting files to audit. No changes were made.
