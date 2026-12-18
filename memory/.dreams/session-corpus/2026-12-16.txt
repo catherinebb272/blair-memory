@@ -1,1 +1,5 @@
 [main/sessions/main/fb71961c-c4c1-4977-989a-280cc8c3cf84#L12] Assistant: Pulled `heyron-tutorial` into the local mirror successfully (commit `eca3e4a`).
+[main/sessions/main/6c6e1594-3d31-4669-81ce-4af10a216475#L1072] User: On Etsy, if I have seasonal products like Christmas ornaments that didn't even get views, should I remove them now since thee isn't time to produce before Christmas? I'll keep the "My first home" ornaments until they expire since realtors could by them, but it seems like th
+[main/sessions/main/6c6e1594-3d31-4669-81ce-4af10a216475#L1073] Assistant: Yeah, deactivate them now. Here's why: **The money angle:** Etsy charges $0.20 every time a listing is published or auto-renews (every 4 months). If these have been live since before August/September, they'll auto-renew again in January and you'll pay for listings that
+[main/sessions/main/6c6e1594-3d31-4669-81ce-4af10a216475#L1073] Assistant: actually makes sense.
+[main/sessions/main/92981c1c-5d15-466e-8469-dbc015a67e95#L15] Assistant: The Etsy check-in email was not sent. AgentMail returned 403 Forbidden when I tried to send it, and the inbox lookup was also forbidden.
