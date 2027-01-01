@@ -1,1 +1,2 @@
 [main/sessions/main/3be3a075-e5ee-48ce-a835-79b3dee774f4#L12] Assistant: Pulled `heyron-tutorial` into the local mirror successfully (commit `eca3e4a`).
+[main/sessions/main/f696ffbc-33fa-496f-86b5-6ecb6f628bc5#L15] Assistant: The Etsy check-in email could not be sent. AgentMail returned **403 Forbidden** for the requested sender, and listing available inboxes also returned 403, so I couldn’t verify an alternate sender.
